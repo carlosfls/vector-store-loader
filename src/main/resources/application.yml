@@ -1,0 +1,6 @@
+spring:
+  application:
+    name: vector-store-loader
+
+server:
+  port: 0
