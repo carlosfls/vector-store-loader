@@ -16,8 +16,8 @@ spring:
 
 file:
   supplier:
-    directory: /tmp/files #directory where the files are stored
-    filename-regex: .*\.(pdf|doc|txt) #for reading only PDF,doc or txt files
+    directory: /var/dropoff #directory where the files are stored
+    filename-regex: .*\.(pdf|doc|txt) #for reading only PDF, doc or txt files
 
 server:
   port: 0
