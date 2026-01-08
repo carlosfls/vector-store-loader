@@ -1,6 +1,23 @@
 spring:
   application:
     name: vector-store-loader
+  #creating the collection in Qdrant for storing the documents
+  ai:
+    vectorstore:
+      qdrant:
+        initialize-schema: true
+        collection-name: Documents
+    openai:
+      api-key: ${OPEN_AI_SECRET}
+
+  cloud:
+    function:
+      definition: fileSupplier|documentReader|splitter|titleDeterminer|vectorStoreConsumer
+
+file:
+  supplier:
+    directory: /tmp/files #directory where the files are stored
+    filename-regex: .*\.(pdf|doc|txt) #for reading only PDF,doc or txt files
 
 server:
   port: 0
